@@ -3,7 +3,7 @@ def area(a, b):
 
 
 def perimeter(a, b):
-    return 2 * (a + b)
+    return 2 * (a + b) + 304
 
 import unittest
 
